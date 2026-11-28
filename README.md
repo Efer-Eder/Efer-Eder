@@ -36,6 +36,10 @@ agent-orchestra         testar com provedor real e publicar o instalador
 
 ### rodando de verdade
 
+**Contraprova**: os testes passam, mas nenhum percebe o código quebrado. Depois de asserções de verdade, aprovado.
+
+<p align="center"><a href="https://github.com/Efer-Eder/contraprova"><img src="https://raw.githubusercontent.com/Efer-Eder/contraprova/main/docs/assets/demo-pt.gif" alt="Contraprova no terminal: inconclusivo com testes fracos, aprovado com asserções de verdade" width="75%"></a></p>
+
 **Brasil Dev Kit**: CEP, feriados e CNPJ direto do terminal.
 
 <p align="center"><a href="https://github.com/Efer-Eder/brasil-dev-kit"><img src="https://raw.githubusercontent.com/Efer-Eder/brasil-dev-kit/main/docs/assets/readme/terminal-pt.gif" alt="Brasil Dev Kit no terminal" width="75%"></a></p>
