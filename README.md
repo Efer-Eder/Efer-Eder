@@ -8,6 +8,17 @@ fora do expediente, construo ferramentas open source e APIs.
 
 ### ~/open-source
 
+<a href="https://github.com/Efer-Eder/contraprova"><img src="assets/ls-contraprova.svg" alt="Contraprova: CLI que fiscaliza o código feito por agentes de IA com evidência real" width="100%"></a>
+
+**Contraprova**: desenvolva com IA, valide com evidências. A CLI roda os testes do projeto, injeta defeitos numa cópia e só aprova se os testes pegarem todos. Saída real no meu próprio Brasil Dev Kit:
+
+```text
+$ npx --yes github:Efer-Eder/contraprova check
+Prova de eficácia: 9 de 10 defeitos válidos detectados, 1 não detectados
+Decisão: INCONCLUSIVO
+  - 1 defeito(s) introduzido(s) sobreviveram: os testes continuaram passando com o código alterado.
+```
+
 <a href="https://github.com/Efer-Eder/brasil-dev-kit"><img src="assets/ls-brasil-dev-kit.svg" alt="Brasil Dev Kit: 238 testes · 96% de cobertura" width="100%"></a>
 <a href="https://github.com/Efer-Eder/brasil-tax-playground"><img src="assets/ls-brasil-tax-playground.svg" alt="Brasil Tax Playground: 165 testes · paridade 104/104 com o motor" width="100%"></a>
 <a href="https://github.com/Efer-Eder/agent-orchestra"><img src="assets/ls-agent-orchestra.svg" alt="Agent Orchestra: 116 testes TS · 10 testes Rust" width="100%"></a>
@@ -17,6 +28,7 @@ fora do expediente, construo ferramentas open source e APIs.
 ```text
 atualizado em 2026-11
 
+contraprova             adaptadores por ecossistema, isolamento e testes independentes
 brasil-dev-kit          publicar a 0.1.0 no npm
 brasil-tax-playground   paridade na CI e emissor didático de NFS-e
 agent-orchestra         testar com provedor real e publicar o instalador
